@@ -277,7 +277,7 @@ CREATION_TEST_IGNORE_SUBTYPES(/mob/living/basic/slime/random)
 			. += "It is glowing alarmingly with high levels of electrical activity."
 
 	if(overcrowded)
-		. += span_warning("It seems too overcroweded to properly reproduce!")
+		. += span_warning("It seems too overcrowded to properly reproduce!")
 
 /mob/living/basic/slime/proc/get_discovery_id()
 	return "[slime_type.colour] slime"
@@ -468,7 +468,7 @@ CREATION_TEST_IGNORE_SUBTYPES(/mob/living/basic/slime/random)
 /mob/living/basic/slime/proc/set_playable_slime(ban_type)
 	playable = TRUE
 	playable_bantype = ban_type
-	LAZYADD(GLOB.mob_spawners["[master ? "[master.real_name]'s slime" : "free [slime_type.colour] slime"]"], src)
+	LAZYOR(GLOB.mob_spawners["[master ? "[master.real_name]'s slime" : "free [slime_type.colour] slime"]"], src)
 	SSmobs.update_spawners()
 	if(!key)
 		notify_ghosts("[name] can be controlled", source = src)
