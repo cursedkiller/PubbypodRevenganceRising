@@ -36,8 +36,8 @@
 /turf/open/floor/iron/dark,
 /area/station/science/misc_lab{
     icon_state = "science"
-
 }
+)
 "aaC" = (
 /obj/structure/grille/broken,
 /obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer2,
